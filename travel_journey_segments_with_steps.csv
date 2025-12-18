@@ -1,0 +1,30 @@
+Trip,Location,StartDate,EndDate,DurationDays,Suitcases,Bags,With,Steps,Photos,Videos,Lost Items,TotalStepsFromHealth,DaysWithStepsData,AvgDailyStepsFromHealth
+Friends visiting Trip,"Strasbourg, France",2025-06-27,2025-06-28,1.0,3.0,1.0,"Lilo, Doupan",,203.0,0.0,Adpater,15805,1,15805.0
+Friends visiting Trip,"Eguisheim, France",2025-06-28,2025-06-29,1.0,3.0,1.0,"Lilo, Doupan, Feifei, pengfei, Sisi",,169.0,7.0,,30552,1,30552.0
+Friends visiting Trip,"Weil am Rhein, Germen",2025-06-29,2025-06-29,0.5,0.0,0.0,-,,84.0,9.0,,27788,1,27788.0
+Friends visiting Trip,"Zurich, Switzerland",2025-06-29,2025-06-30,1.0,3.0,1.0,"Lilo, Doupan",,25.0,1.0,,27788,1,27788.0
+Friends visiting Trip,"Interlaken, Jungfranjoch, Wengen, Switzerland",2025-06-30,2025-07-02,2.0,3.0,1.0,"Lilo, Doupan",,214.0,12.0,,56473,2,28236.5
+Friends visiting Trip,"Zermatt, Switzerland",2025-07-02,2025-07-04,2.0,3.0,1.0,"Lilo, Doupan",,328.0,17.0,,42817,2,21408.5
+Friends visiting Trip,"Paris, France",2025-07-04,2025-07-07,3.0,3.0,1.0,"Lilo, Doupan",,205.0,14.0,,73374,3,24458.0
+Africa Escape,"Arusha, Tanzania",2025-07-23,2025-07-25,2.0,1.0,1.0,Jesse,,122.0,0.0,Hairband,18428,2,9214.0
+Africa Escape,"Babati, Tanzania",2025-07-25,2025-07-25,1.0,1.0,1.0,Jesse,,309.0,60.0,,20527,1,20527.0
+Africa Escape,"Serengeti, Tanzania",2025-07-25,2025-07-30,5.0,1.0,1.0,Jesse,,961.0,206.0,,92107,5,18421.4
+Africa Escape,"Ngorongoro, Tanzania",2025-07-30,2025-07-31,1.0,1.0,1.0,Jesse,,462.0,66.0,,19610,1,19610.0
+Africa Escape,"Arusha, Tanzania",2025-07-31,2025-08-01,1.0,1.0,1.0,Jesse,,14.0,4.0,,26004,1,26004.0
+Africa Escape,"Moshi, Tanzania",2025-08-01,2025-08-02,1.0,1.0,1.0,Jesse,,55.0,21.0,,35142,1,35142.0
+Africa Escape,"Andacibe, Madagascar",2025-08-02,2025-08-06,3.0,1.0,1.0,Jesse,,546.0,92.0,Glasses,81384,4,20346.0
+Africa Escape,"Antananarivo, Madagascar",2025-08-06,2025-08-06,1.0,1.0,1.0,Jesse,,107.0,20.0,,43407,1,43407.0
+Africa Escape,"Morondava, Madagascar",2025-08-06,2025-08-07,1.0,1.0,1.0,Jesse,,343.0,43.0,,43407,1,43407.0
+Africa Escape,"Kirindy, Madagascar",2025-08-07,2025-08-08,1.0,1.0,1.0,Jesse,,77.0,19.0,,18643,1,18643.0
+Africa Escape,"Morondava, Madagascar",2025-08-08,2025-08-09,1.0,1.0,1.0,Jesse,,180.0,12.0,,30368,1,30368.0
+Africa Escape,"Antsirabe, Madagascar",2025-08-09,2025-08-11,2.0,1.0,1.0,Jesse,,207.0,60.0,,33825,2,16912.5
+Africa Escape,"Antananarivo, Madagascar",2025-08-11,2025-08-11,1.0,1.0,1.0,Jesse,,152.0,18.0,,26373,1,26373.0
+Africa Escape,"Black River, Mauritius",2025-08-11,2025-08-17,6.0,1.0,1.0,Jesse,,585.0,63.0,Sunscreen,115160,6,19193.333333333332
+Africa Escape,"Port Louis, Mauritius",2025-08-17,2025-08-18,1.0,1.0,1.0,Jesse,,99.0,0.0,,11984,1,11984.0
+Way Back Home,"London, UK",2025-08-18,2025-08-19,1.0,1.0,1.0,-,,62.0,4.0,,28552,1,28552.0
+Trip of Gaudí,"Barcelona, Spain",2025-09-19,2025-09-24,5.0,2.0,1.0,Lilo,,1805.0,101.0,,129555,5,25911.0
+Alumni reunion trip,"West Point, NY",2025-09-27,2025-09-28,1.0,0.0,1.0,"Lilo, Alumni",,57.0,1.0,,23571,1,23571.0
+Steventeen Concert,"Miami, FL",2025-10-24,2025-10-28,4.0,2.0,1.0,Lilo,,351.0,68.0,,71618,4,17904.5
+Thanksgiving Family Trip,"Katerskill, NY",2025-11-27,2025-12-01,4.0,2.0,2.0,"Lilo, Doupan",,179.0,43.0,,64180,4,16045.0
+Family New Year Trip,"Truckee, CA (Lake Tahoe)",2025-12-27,2025-12-28,2.0,,,"Lilo, Doupan, Mom, Dad",,,,,0,0,0.0
+Family New Year Trip,"Westwood, CA (Lassen Volcanic National Park)",2025-12-28,2026-01-01,4.0,,,"Lilo, Doupan, Mom, Dad",,,,,0,0,0.0
